@@ -1,5 +1,5 @@
 <h1 align="center">Muhammad Sohail</h1>
-<p align="center">Data & AI Engineer · Université d'Évry Paris-Saclay · Incoming PhD on sovereign and secure AI</p>
+<p align="center">Data & AI Engineer · Université d'Évry Paris-Saclay · PhD candidate in sovereign and secure multimodal AI</p>
 
 <p align="center">
   <a href="https://callsohail.dev"><img src="https://img.shields.io/badge/callsohail.dev-111?style=flat-square&logo=astro&logoColor=white" alt="Website"></a>
@@ -12,7 +12,9 @@
 
 I build AI platforms that run on our own hardware. At the university's IT department I look after EveGPT, a self-hosted assistant for staff built on Open WebUI, and its student counterpart. Everything from GPU serving to retrieval to the tools people click on happens on-premise, with no data leaving campus.
 
-In October 2026 I start a PhD on sovereign and secure AI at Université Paris-Saclay (IBISC lab). The research picks up where the day job leaves off: what happens to security when institutions run their own LLM pipelines, and how to spot prompt injection, abuse and data leaks in the logs.
+Since October 2026 I'm also a PhD candidate at Université Paris-Saclay, in the IBISC lab. My research is on sovereign and secure multimodal AI: AI assistants that run on trusted local infrastructure and keep people's data private. I'm doing the PhD through a lifelong learning (LLL) program while I keep working as a Data & AI Engineer, so what I build in production and what I study in research feed into each other.
+
+Research focus: multimodal AI · secure AI · self-hosted LLMs · privacy-preserving systems
 
 ### What I work on
 
@@ -51,6 +53,7 @@ In October 2026 I start a PhD on sovereign and secure AI at Université Paris-Sa
 
 ### Background
 
+- PhD candidate, sovereign and secure multimodal AI, Université Paris-Saclay (IBISC lab), since October 2026, lifelong learning (LLL) program
 - MSc in Data Science and Network Intelligence, Télécom SudParis (Institut Polytechnique de Paris), 2025
 - BSc in Computer Science, University of Malakand
 - Freelance AI and data consulting, delivered remotely in English
